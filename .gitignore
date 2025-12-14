@@ -1,0 +1,12 @@
+# Backend (Spring Boot)
+ElectroShop_backend/target/
+ElectroShop_backend/.idea/
+ElectroShop_backend/*.iml
+
+# Frontend (React + Node)
+ElectroShop_frontend/node_modules/
+ElectroShop_frontend/dist/
+ElectroShop_frontend/.env
+
+# Sistema
+.DS_Store
