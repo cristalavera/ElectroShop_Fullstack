@@ -1,12 +1,75 @@
+# ========================
 # Backend (Spring Boot)
+# ========================
+
+# Carpeta de compilación
 ElectroShop_backend/target/
+
+# Archivos de IDE
 ElectroShop_backend/.idea/
 ElectroShop_backend/*.iml
 
+# Logs y otros archivos generados
+ElectroShop_backend/logs
+ElectroShop_backend/*.log
+
+# Maven wrapper
+ElectroShop_backend/.mvn/wrapper/maven-wrapper.jar
+
+# ========================
 # Frontend (React + Node)
+# ========================
+
+# Node modules y compilados
 ElectroShop_frontend/node_modules/
 ElectroShop_frontend/dist/
-ElectroShop_frontend/.env
+ElectroShop_frontend/dist-ssr/
+ElectroShop_frontend/*.local
 
-# Sistema
+# Logs de npm/yarn/pnpm
+ElectroShop_frontend/npm-debug.log*
+ElectroShop_frontend/yarn-debug.log*
+ElectroShop_frontend/yarn-error.log*
+ElectroShop_frontend/pnpm-debug.log*
+ElectroShop_frontend/lerna-debug.log*
+
+# ========================
+# Archivos y carpetas de IDE/Editor
+# ========================
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# IntelliJ / IDEA
+.idea
+*.iws
+*.iml
+*.ipr
+
+# Eclipse / Spring Tools
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Archivos del sistema
 .DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
