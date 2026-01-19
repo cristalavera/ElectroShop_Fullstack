@@ -2,6 +2,10 @@
 # Backend (Spring Boot)
 # ========================
 
+# Variables de entorno
+.env
+ElectroShop_backend/.env
+
 # Carpeta de compilación
 ElectroShop_backend/target/
 
@@ -13,12 +17,11 @@ ElectroShop_backend/*.iml
 ElectroShop_backend/logs
 ElectroShop_backend/*.log
 
-# Maven wrapper
-ElectroShop_backend/.mvn/wrapper/maven-wrapper.jar
-
 # ========================
 # Frontend (React + Node)
 # ========================
+
+ElectroShop_frontend/.env
 
 # Node modules y compilados
 ElectroShop_frontend/node_modules/
